@@ -33,7 +33,7 @@ app.use(express.urlencoded({ extended: false }));
 // Express session
 app.use(
   session({
-    secret: "REDACTED_SESSION_SECRET",
+    secret: process.env.SESSION_SECRET,
     resave: true,
     saveUninitialized: true
   })
