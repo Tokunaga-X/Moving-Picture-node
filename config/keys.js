@@ -1,3 +1,3 @@
 module.exports = {
-    MongoURL: 'REDACTED_MONGODB_URI'
+    MongoURL: process.env.MONGODB_URI
 }
